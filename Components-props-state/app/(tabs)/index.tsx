@@ -28,7 +28,7 @@ export default function HomeScreen() {
           <HelloWave />
         </View>
         <ThemedText type="subtitle" style={styles.cardSubtitle}>
-          I am the parent screen with a clean state card.
+          Ako ang Parent Screen
         </ThemedText>
 
         <View style={styles.infoCard}>
@@ -124,7 +124,7 @@ const styles = StyleSheet.create({
   },
   actionCard: {
     borderRadius: 24,
-    backgroundColor: '#f5f7ff',
+    backgroundColor: '#dfe7e7',
     padding: 20,
     gap: 16,
   },
@@ -151,10 +151,10 @@ const styles = StyleSheet.create({
     minHeight: 54,
   },
   primaryButton: {
-    backgroundColor: '#ff2d95',
+    backgroundColor: '#612dff',
   },
   secondaryButton: {
-    backgroundColor: '#ff5f5f',
+    backgroundColor: '#ff5f72',
   },
   tertiaryButton: {
     backgroundColor: '#8f919d',
